@@ -23,5 +23,6 @@ DOMAIN-SUFFIX,cf.xmsl.org
 DOMAIN-SUFFIX,line.xmsl.org
 DOMAIN-SUFFIX,pm.xmsl.org
 DOMAIN-SUFFIX,cf.emby.ml
-DOMAIN-SUFFIX,cf.imetyou.top
+DOMAIN-SUFFIX,imetyou.top
+DOMAIN-SUFFIX,xxlb.net
 IP-CIDR,161.97.148.156/24,no-resolve
